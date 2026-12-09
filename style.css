@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 255, 0.475);
+    background-image: url("https://images.unsplash.com/photo-1792997129372-8c3b0d21f43e?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+}
+#main #head{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 10%;
+    background-color: rgba(235, 245, 245, 0.737);
+}
+#head #left{
+    gap: 40px;
+    left: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60%;
+    height: 100%;
+    /* background-color: rgb(189, 32, 134); */
+}
+#left #logo{
+    gap: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40%;
+    height: 100%;
+/* background-color: brown; */
+}
+.ms-logo{
+    display: grid;
+    grid-template-columns: 10px 10px;
+    grid-template-rows: 10px 10px;
+    gap: 2px;
+}
+.red{
+    background-color: #f75224;
+}
+.green{
+    background-color: #7fba00;
+}
+.blue{
+    background-color: #00a4ef;
+}
+.yellow{
+    background-color: #ffb900;
+}
+#logo h1{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    top: 8px;
+    left: 30px;
+}
+#left #menu{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    width: 70%;
+    height: 100%;
+    /* background-color: bisque; */
+}
+#menu h2{
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+font-weight: 400;
+font: 300;
+}
+#right{
+    gap: 35px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    width: 35%;
+    height: 100%;
+    /* background-color: aquamarine; */
+}
+#right h3{
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+font-weight: 380;
+font: 200;
+}
